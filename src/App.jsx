@@ -21,15 +21,6 @@ function App(){
     console.log(movies);
   }
 
-  const handleSearch = async (searchTerm) => {
-    if (searchTerm.trim() === "") {
-        getMovies(); // Show all movies if search is empty
-        return;
-    }
-    const results = await searchMovies(searchTerm);
-    setMovies(results);
-  };
-
   useEffect(() => {
     getMovies();
   }, []);
@@ -73,7 +64,7 @@ function App(){
 
   return(
     <div className="text-[#e0e1dd] relative">
-      <Navbar handleSearch={handleSearch} setMovies={setMovies}/>
+      <Navbar setMovies={setMovies}/>
 
       <section className="flex flex-col my-10 max-w-[1100px] mx-auto text-center">
 

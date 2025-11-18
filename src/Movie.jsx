@@ -35,6 +35,6 @@ const Movie = ({movie}) => {
             </Link>
         </>
     )
-}
+};
 
 export default Movie;

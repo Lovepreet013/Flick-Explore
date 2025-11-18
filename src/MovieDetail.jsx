@@ -113,7 +113,7 @@ const MovieDetail = () => {
 
                     {movieCredits && 
                         <div className="max-w-[1100px] mx-auto mt-10">
-                            <h1 className="text-2xl font-semibold">Top Billed Cast</h1>
+                            <h1 className="text-xl font-semibold">Top Billed Cast</h1>
 
                             <div className="flex space-x-6 overflow-x-auto pb-4 scrollbar-thin scrollbar-track-transparent scrollbar-thumb-gray-600 mt-10">
                                 {movieCredits.cast.slice(0, 12).map((cast) => (
